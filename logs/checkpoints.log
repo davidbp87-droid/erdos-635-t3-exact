@@ -1,0 +1,4 @@
+checkpoint N 1023 edges 4696 M(3,N) 517.0 sec 0.3 HighsModelStatus.kOptimal
+checkpoint N 4095 edges 24472 M(3,N) 2054.0 sec 1.9 HighsModelStatus.kOptimal
+checkpoint N 8191 edges 54619 M(3,N) 4103.0 sec 5.2 HighsModelStatus.kOptimal
+checkpoint N 16383 edges 120582 M(3,N) 8199.0 sec 17.5 HighsModelStatus.kOptimal
